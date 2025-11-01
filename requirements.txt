@@ -1,0 +1,12 @@
+streamlit
+Pillow
+agno
+google-genai
+duckduckgo-search
+ddgs
+sentence_transformers
+nltk 
+rouge-score
+seaborn
+matplotlib
+pandas

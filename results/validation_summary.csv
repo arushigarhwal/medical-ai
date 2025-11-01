@@ -1,0 +1,9 @@
+Metric,Value
+Test Name Accuracy (%),95.45
+Value Accuracy (%),96.97
+Unit Accuracy (%),68.18
+Table Extraction Accuracy (%),86.87
+BLEU Score,0.007
+ROUGE-L Score,0.128
+Semantic Summary Similarity,0.564
+Report-Level Similarity,0.556

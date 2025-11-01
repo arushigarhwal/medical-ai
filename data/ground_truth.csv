@@ -1,0 +1,67 @@
+Report_ID,Test_Name,True_Value,Unit,Ref_Low,Ref_High,Truth_Flag,True_Summary
+Anonymized_Blood_Test_Report_page-0001,TOTAL WBC COUNT,5600,Cells/Cumm,4000,11000,NORMAL,White blood cell count is within normal range.
+Anonymized_Blood_Test_Report_page-0001,Polymorphs,61,%,40,65,NORMAL,Polymorph percentage is normal.
+Anonymized_Blood_Test_Report_page-0001,Lymphocytes,30,%,20,45,NORMAL,Lymphocyte percentage is within normal limits.
+Anonymized_Blood_Test_Report_page-0001,Eosinophils,4,%,1,6,NORMAL,Eosinophil count is within normal range.
+Anonymized_Blood_Test_Report_page-0001,Monocyte,5,%,2,8,NORMAL,Monocyte count is within the expected range.
+Anonymized_Blood_Test_Report_page-0001,Basophils,0,%,0,1,NORMAL,Basophil count is normal.
+Anonymized_Blood_Test_Report_page-0001,HAEMOGLOBIN (Hb),10.6,g/dL,12,16,LOW,Haemoglobin is slightly below normal; may indicate mild anaemia.
+Anonymized_Blood_Test_Report_page-0001,PCV (HCT),36.5,%,37,47,LOW,Hematocrit is slightly low for females; may suggest anaemia.
+Anonymized_Blood_Test_Report_page-0001,RBC COUNT,4.12,Millions/Cumm,3.8,4.8,NORMAL,Red blood cell count is within normal limits.
+Anonymized_Blood_Test_Report_page-0001,MCV,76.8,fL,76,96,NORMAL,Mean corpuscular volume is normal.
+Anonymized_Blood_Test_Report_page-0001,MCH,28.6,pg,27,31,NORMAL,Mean corpuscular haemoglobin is within the expected range.
+Anonymized_Blood_Test_Report_page-0001,MCHC,32.6,g/dL,30,35,NORMAL,Mean corpuscular haemoglobin concentration is normal.
+Anonymized_Blood_Test_Report_page-0001,PLATELET COUNT,2.35,Lakhs/Cumm,1.5,4,NORMAL,Platelet count is within normal range.
+Anonymized_Blood_Test_Report_page-0001,MPV,10,fL,6,10,NORMAL,Mean platelet volume is at the upper end of normal range.
+Anonymized_Blood_Test_Report_page-0002,ESR (30 mins /1 hr),25,mm/hr,0,20,HIGH,ESR is slightly elevated; may indicate mild inflammation or infection.
+Anonymized_Blood_Test_Report_page-0003,BLOOD GLUCOSE (Fasting),106.5,mg/dl,70,110,NORMAL,Fasting blood glucose is within the normal range.
+Anonymized_Blood_Test_Report_page-0003,Glycosylated Haemoglobin (HbA1c),5.2,%,0,6,NORMAL,HbA1c is normal; indicates good long-term blood sugar control.
+Anonymized_Blood_Test_Report_page-0003,Estimated Average Glucose (eAG),102.5,mg/dl,70,126,NORMAL,eAG value is consistent with healthy glucose control.
+Anonymized_Blood_Test_Report_page-0003,TOTAL CHOLESTEROL,215.6,mg/dl,0,220,NORMAL,Total cholesterol is within the desirable limit.
+Anonymized_Blood_Test_Report_page-0003,TRIGLYCERIDES (TGL),152,mg/dl,0,150,HIGH,Triglyceride levels are slightly elevated; may indicate borderline high lipid levels.
+Anonymized_Blood_Test_Report_page-0003,HDL CHOLESTEROL,42.3,mg/dl,40,60,NORMAL,HDL cholesterol is in the normal range; moderate heart protection.
+Anonymized_Blood_Test_Report_page-0003,LDL - CHOLESTEROL,142.9,mg/dl,0,170,NORMAL,LDL cholesterol is within normal range but on the higher side; maintain healthy diet and exercise.
+Anonymized_Blood_Test_Report_page-0004,VLDL CHOLESTEROL,30.4,mg/dl,0,46,NORMAL,VLDL cholesterol is within normal limits.
+Anonymized_Blood_Test_Report_page-0004,NON HDL CHOLESTEROL,173.3,mg/dl,0,130,HIGH,Non-HDL cholesterol is elevated; indicates increased cardiovascular risk.
+Anonymized_Blood_Test_Report_page-0004,TOTAL CHOL/HDL CHOL. RATIO,5.1,,0,4.5,HIGH,Cholesterol ratio is higher than desirable; maintain healthy diet and exercise.
+Anonymized_Blood_Test_Report_page-0004,LDL/HDL Ratio,3.4,,2.5,3.5,NORMAL,LDL/HDL ratio is within the acceptable range.
+Anonymized_Blood_Test_Report_page-0004,UREA,15.6,mg/dl,0,50,NORMAL,Urea level is normal for adults below 65 years.
+Anonymized_Blood_Test_Report_page-0004,CREATININE,0.69,mg/dl,0.6,1.2,NORMAL,Creatinine level is within normal range for females.
+Anonymized_Blood_Test_Report_page-0004,URIC ACID,5.2,mg/dl,0,7,NORMAL,Uric acid level is within normal range.
+Anonymized_Blood_Test_Report_page-0004,SODIUM,138,mEq/L,136,145,NORMAL,Sodium level is normal.
+Anonymized_Blood_Test_Report_page-0004,POTASSIUM,3.9,mEq/L,3.5,5.1,NORMAL,Potassium level is within normal limits.
+Anonymized_Blood_Test_Report_page-0004,CHLORIDE,102.3,mmol/L,97,107,NORMAL,Chloride level is normal.
+Anonymized_Blood_Test_Report_page-0004,BICARBONATE,23.6,mEq/L,23,29,NORMAL,Bicarbonate level is within normal physiological range.
+Anonymized_Blood_Test_Report_page-0004,BILIRUBIN (TOTAL),0.76,mg/dl,0,1,NORMAL,Total bilirubin is normal.
+Anonymized_Blood_Test_Report_page-0004,BILIRUBIN (DIRECT),0.35,mg/dl,0.2,0.4,NORMAL,Direct bilirubin is within the expected range.
+Anonymized_Blood_Test_Report_page-0005,BILIRUBIN (INDIRECT),0.41,mg/dl,0.2,1,NORMAL,Indirect bilirubin is within normal limits.
+Anonymized_Blood_Test_Report_page-0005,TOTAL PROTEIN,7.6,gm/dl,6.6,8.7,NORMAL,Total protein level is within the normal range.
+Anonymized_Blood_Test_Report_page-0005,ALBUMIN,4.2,gm/dl,3.4,4.8,NORMAL,Albumin concentration is normal.
+Anonymized_Blood_Test_Report_page-0005,GLOBULIN,3.4,g/dl,3,3.5,NORMAL,Globulin level is within the expected range.
+Anonymized_Blood_Test_Report_page-0005,A/G Ratio,1.2,,1.2,1.5,NORMAL,A/G ratio is at the lower end of normal; balanced protein levels.
+Anonymized_Blood_Test_Report_page-0005,SGOT (AST),25.63,U/L,0,32,NORMAL,AST enzyme levels are within normal range.
+Anonymized_Blood_Test_Report_page-0005,SGPT (ALT),18.65,U/L,0,31,NORMAL,ALT enzyme levels are normal.
+Anonymized_Blood_Test_Report_page-0005,ALKALINE PHOSPHATASE,81.32,U/L,42,98,NORMAL,Alkaline phosphatase level is normal.
+Anonymized_Blood_Test_Report_page-0005,GAMMA GT,15.3,U/L,7,35,NORMAL,Gamma GT level is within normal range.
+Anonymized_Blood_Test_Report_page-0006,CALCIUM,9.1,mg/dl,8.6,10.2,NORMAL,Calcium level is within the normal range for adults.
+Anonymized_Blood_Test_Report_page-0007,T3 (Triiodothyronine),0.78,ng/ml,0.58,1.59,NORMAL,T3 level is within the normal range; indicates healthy thyroid function.
+Anonymized_Blood_Test_Report_page-0007,T4 (Thyroxine),6.98,µg/dl,4.5,12.5,NORMAL,T4 level is within normal range.
+Anonymized_Blood_Test_Report_page-0007,TSH (Thyroid Stimulating Hormone),5.12,µIU/ml,0.35,5.5,NORMAL,TSH level is within normal range but near upper limit; thyroid function appears stable.
+Anonymized_Blood_Test_Report_page-0007,VITAMIN B12,128.6,pg/ml,197,771,LOW,Vitamin B12 is below normal; may suggest possible deficiency or poor absorption.
+Anonymized_Blood_Test_Report_page-0008,Vitamin D3 (125 Dihydroxy),10.35,ng/ml,20,30,LOW,Vitamin D3 level indicates deficiency; supplementation and sunlight exposure recommended.
+Anonymized_Blood_Test_Report_page-0009,Colour,Pale yellow,,Straw yellow,,NORMAL,Urine color is pale yellow  within normal limits.
+Anonymized_Blood_Test_Report_page-0009,Appearance,Clear,,Clear,,NORMAL,Urine appearance is clear  indicating normal hydration.
+Anonymized_Blood_Test_Report_page-0009,SP.Gravity,1.02,,1.01,1.025,NORMAL,Specific gravity is normal  showing normal kidney concentration ability.
+Anonymized_Blood_Test_Report_page-0009,pH,6.5,,5,8,NORMAL,Urine pH is within normal range.
+Anonymized_Blood_Test_Report_page-0009,Protein,Nil,,Nil,,NORMAL,No protein detected; normal kidney function.
+Anonymized_Blood_Test_Report_page-0009,Glucose(F/PP/R),Nil,,Nil,,NORMAL,No glucose detected; normal result.
+Anonymized_Blood_Test_Report_page-0009,Ketone,Negative,,Negative,,NORMAL,No ketones detected; normal metabolic state.
+Anonymized_Blood_Test_Report_page-0009,Nitrites,Negative,,Negative,,NORMAL,No nitrites present; suggests absence of bacterial infection.
+Anonymized_Blood_Test_Report_page-0009,Bile Salts,Absent,,Absent,,NORMAL,No bile salts detected; normal liver function.
+Anonymized_Blood_Test_Report_page-0009,Bile Pigment,Absent,,Absent,,NORMAL,No bile pigment detected; normal liver function.
+Anonymized_Blood_Test_Report_page-0009,Urobilinogen,Present in Normal,,Present in normal,,NORMAL,Urobilinogen level is normal.
+Anonymized_Blood_Test_Report_page-0009,Pus Cells,06-Aug,/hpf,Up to 5,,HIGH,Pus cells slightly elevated; may indicate mild urinary infection.
+Anonymized_Blood_Test_Report_page-0009,Epithelial Cells,05-Jun,/hpf,Up to 5,,HIGH,Slightly increased epithelial cells; possible mild irritation or contamination.
+Anonymized_Blood_Test_Report_page-0009,RBC's,Occasional,/hpf,Nil,,ABNORMAL,Presence of occasional RBCs; may indicate mild hematuria or inflammation.
+Anonymized_Blood_Test_Report_page-0009,Cast,Nil,,Nil,,NORMAL,No casts detected; kidney function appears normal.
+Anonymized_Blood_Test_Report_page-0009,Crystals,Nil,,Nil,,NORMAL,No crystals detected; urine is clear.
